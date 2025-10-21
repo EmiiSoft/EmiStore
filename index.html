@@ -1,1 +1,1509 @@
-<script language=javascript>document.write(unescape('%3C%21DOCTYPE%20html%3E%0A%3Chtml%20lang%3D%22id%22%3E%0A%3Chead%3E%0A%20%20%20%20%3Cmeta%20charset%3D%22UTF-8%22%3E%0A%20%20%20%20%3Cmeta%20name%3D%22viewport%22%20content%3D%22width%3Ddevice-width%2C%20initial-scale%3D1.0%22%3E%0A%20%20%20%20%3Ctitle%3EEmiStore%20-%20Langganan%20Premium%20Tanpa%20Mahal%3C/title%3E%0A%20%20%20%20%3Clink%20href%3D%22https%3A//cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css%22%20rel%3D%22stylesheet%22%3E%0A%20%20%20%20%3Clink%20href%3D%22https%3A//fonts.googleapis.com/css2%3Ffamily%3DPoppins%3Awght@300%3B400%3B500%3B600%3B700%26display%3Dswap%22%20rel%3D%22stylesheet%22%3E%0A%20%20%20%20%3Cstyle%3E%0A%20%20%20%20%20%20%20%20*%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20margin%3A%200%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20padding%3A%200%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20box-sizing%3A%20border-box%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20%3Aroot%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20--primary%3A%20%23007bff%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20--dark%3A%20%231a1a1a%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20--light%3A%20%23ffffff%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20--gray%3A%20%23f5f5f5%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20--text-dark%3A%20%23333%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20--text-light%3A%20%23666%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20--border%3A%20%23e0e0e0%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20body%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20font-family%3A%20%27Poppins%27%2C%20sans-serif%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20background%3A%20var%28--light%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20color%3A%20var%28--text-dark%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20line-height%3A%201.6%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20transition%3A%20background%200.3s%2C%20color%200.3s%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20body.dark-mode%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20background%3A%20var%28--dark%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20color%3A%20%23e0e0e0%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20--text-dark%3A%20%23e0e0e0%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20--text-light%3A%20%23b0b0b0%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20--gray%3A%20%232a2a2a%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20--border%3A%20%23444%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20/*%20NAVBAR%20*/%0A%20%20%20%20%20%20%20%20nav%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20display%3A%20flex%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20justify-content%3A%20space-between%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20align-items%3A%20center%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20padding%3A%201.2rem%205%25%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20background%3A%20var%28--light%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20border-bottom%3A%201px%20solid%20var%28--border%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20position%3A%20sticky%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20top%3A%200%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20z-index%3A%20100%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20transition%3A%20background%200.3s%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20body.dark-mode%20nav%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20background%3A%20%231f1f1f%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20border-bottom-color%3A%20%23444%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.logo%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20font-size%3A%201.8rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20font-weight%3A%20700%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20color%3A%20var%28--primary%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20display%3A%20flex%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20align-items%3A%20center%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20gap%3A%200.5rem%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.logo%20i%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20font-size%3A%202rem%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.nav-center%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20display%3A%20flex%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20gap%3A%202rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20align-items%3A%20center%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.nav-center%20a%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20text-decoration%3A%20none%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20color%3A%20var%28--text-dark%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20font-weight%3A%20500%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20transition%3A%20color%200.3s%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20position%3A%20relative%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.nav-center%20a%3Ahover%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20color%3A%20var%28--primary%29%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.nav-center%20a%3A%3Aafter%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20content%3A%20%27%27%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20position%3A%20absolute%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20bottom%3A%20-5px%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20left%3A%200%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20width%3A%200%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20height%3A%202px%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20background%3A%20var%28--primary%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20transition%3A%20width%200.3s%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.nav-center%20a%3Ahover%3A%3Aafter%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20width%3A%20100%25%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.nav-right%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20display%3A%20flex%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20align-items%3A%20center%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20gap%3A%201.5rem%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.theme-toggle%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20background%3A%20none%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20border%3A%20none%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20font-size%3A%201.3rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20cursor%3A%20pointer%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20color%3A%20var%28--text-dark%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20transition%3A%20transform%200.3s%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.theme-toggle%3Ahover%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20transform%3A%20rotate%2820deg%29%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20@media%20%28max-width%3A%20768px%29%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20.nav-center%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20gap%3A%201rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20font-size%3A%200.9rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20@media%20%28max-width%3A%20600px%29%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20nav%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20padding%3A%201rem%203%25%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%20%20%20%20.nav-center%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20display%3A%20none%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%20%20%20%20.logo%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20font-size%3A%201.3rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%20%20%20%20.logo%20i%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20font-size%3A%201.5rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20/*%20HERO%20SECTION%20*/%0A%20%20%20%20%20%20%20%20.hero%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20padding%3A%206rem%205%25%204rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20display%3A%20grid%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20grid-template-columns%3A%201fr%201fr%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20gap%3A%203rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20align-items%3A%20center%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20max-width%3A%201400px%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20margin%3A%200%20auto%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.hero-content%20h1%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20font-size%3A%203rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20font-weight%3A%20700%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20margin-bottom%3A%201rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20line-height%3A%201.2%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.hero-content%20p%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20font-size%3A%201.1rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20color%3A%20var%28--text-light%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20margin-bottom%3A%202rem%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.hero-buttons%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20display%3A%20flex%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20gap%3A%201rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20flex-wrap%3A%20wrap%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.btn%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20padding%3A%200.9rem%201.8rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20border%3A%20none%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20border-radius%3A%208px%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20font-size%3A%201rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20font-weight%3A%20600%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20cursor%3A%20pointer%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20transition%3A%20all%200.3s%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20text-decoration%3A%20none%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20display%3A%20inline-block%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20font-family%3A%20%27Poppins%27%2C%20sans-serif%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.btn-primary%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20background%3A%20var%28--primary%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20color%3A%20white%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.btn-primary%3Ahover%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20background%3A%20%230056b3%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20transform%3A%20translateY%28-2px%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20box-shadow%3A%200%208px%2016px%20rgba%280%2C%20123%2C%20255%2C%200.3%29%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.btn-secondary%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20background%3A%20var%28--gray%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20color%3A%20var%28--text-dark%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20border%3A%202px%20solid%20var%28--primary%29%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.btn-secondary%3Ahover%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20background%3A%20var%28--primary%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20color%3A%20white%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20transform%3A%20translateY%28-2px%29%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.hero-image%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20display%3A%20flex%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20justify-content%3A%20center%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20align-items%3A%20center%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20font-size%3A%208rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20opacity%3A%200.1%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20animation%3A%20float%203s%20ease-in-out%20infinite%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20@keyframes%20float%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%200%25%2C%20100%25%20%7B%20transform%3A%20translateY%280px%29%3B%20%7D%0A%20%20%20%20%20%20%20%20%20%20%20%2050%25%20%7B%20transform%3A%20translateY%28-20px%29%3B%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20@media%20%28max-width%3A%20768px%29%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20.hero%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20grid-template-columns%3A%201fr%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20padding%3A%203rem%205%25%202rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%20%20%20%20.hero-content%20h1%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20font-size%3A%202rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%20%20%20%20.hero-content%20p%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20font-size%3A%201rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%20%20%20%20.hero-image%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20display%3A%20none%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20/*%20FEATURES%20SECTION%20*/%0A%20%20%20%20%20%20%20%20.features%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20background%3A%20var%28--gray%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20padding%3A%204rem%205%25%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20margin%3A%203rem%200%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20body.dark-mode%20.features%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20background%3A%20%23242424%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.section-title%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20text-align%3A%20center%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20font-size%3A%202.2rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20font-weight%3A%20700%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20margin-bottom%3A%203rem%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.features-grid%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20display%3A%20grid%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20grid-template-columns%3A%20repeat%28auto-fit%2C%20minmax%28250px%2C%201fr%29%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20gap%3A%202rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20max-width%3A%201400px%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20margin%3A%200%20auto%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.feature-card%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20background%3A%20var%28--light%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20padding%3A%202rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20border-radius%3A%2012px%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20text-align%3A%20center%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20transition%3A%20all%200.3s%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20border%3A%201px%20solid%20var%28--border%29%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20body.dark-mode%20.feature-card%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20background%3A%20%231f1f1f%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.feature-card%3Ahover%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20transform%3A%20translateY%28-8px%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20box-shadow%3A%200%2012px%2024px%20rgba%280%2C%20123%2C%20255%2C%200.15%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20border-color%3A%20var%28--primary%29%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.feature-icon%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20font-size%3A%202.5rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20color%3A%20var%28--primary%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20margin-bottom%3A%201rem%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.feature-card%20h3%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20font-size%3A%201.3rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20margin-bottom%3A%200.8rem%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.feature-card%20p%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20color%3A%20var%28--text-light%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20font-size%3A%200.95rem%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20/*%20PRODUCTS%20SECTION%20*/%0A%20%20%20%20%20%20%20%20.products%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20padding%3A%204rem%205%25%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20max-width%3A%201400px%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20margin%3A%200%20auto%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.product-filters%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20display%3A%20flex%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20gap%3A%201rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20margin-bottom%3A%202rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20flex-wrap%3A%20wrap%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.filter-btn%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20padding%3A%200.6rem%201.2rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20border%3A%202px%20solid%20var%28--border%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20background%3A%20var%28--light%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20border-radius%3A%208px%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20cursor%3A%20pointer%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20font-weight%3A%20500%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20transition%3A%20all%200.3s%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20color%3A%20var%28--text-dark%29%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20body.dark-mode%20.filter-btn%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20background%3A%20%231f1f1f%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20border-color%3A%20%23444%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.filter-btn%3Ahover%2C%0A%20%20%20%20%20%20%20%20.filter-btn.active%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20border-color%3A%20var%28--primary%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20background%3A%20var%28--primary%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20color%3A%20white%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.products-grid%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20display%3A%20grid%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20grid-template-columns%3A%20repeat%28auto-fill%2C%20minmax%28280px%2C%201fr%29%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20gap%3A%202rem%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.product-card%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20background%3A%20var%28--light%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20border%3A%201px%20solid%20var%28--border%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20border-radius%3A%2012px%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20overflow%3A%20hidden%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20transition%3A%20all%200.3s%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20body.dark-mode%20.product-card%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20background%3A%20%231f1f1f%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20border-color%3A%20%23444%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.product-card%3Ahover%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20transform%3A%20translateY%28-8px%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20box-shadow%3A%200%2012px%2028px%20rgba%280%2C%20123%2C%20255%2C%200.2%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20border-color%3A%20var%28--primary%29%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.product-header%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20background%3A%20linear-gradient%28135deg%2C%20var%28--primary%29%2C%20%230056b3%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20padding%3A%202rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20text-align%3A%20center%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20color%3A%20white%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.product-icon%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20font-size%3A%203rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20margin-bottom%3A%200.5rem%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.product-name%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20font-size%3A%201.3rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20font-weight%3A%20700%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.product-body%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20padding%3A%201.5rem%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20.product-desc%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20color%3A%20var%28--text-light%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20font-size%3A%200.9rem%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20margin-bottom%3A%201.2rem%3B%0A%20%20%20%20%20%20%20%20%2
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EmiStore - Langganan Premium Tanpa Mahal</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #007bff;
+            --dark: #1a1a1a;
+            --light: #ffffff;
+            --gray: #f5f5f5;
+            --text-dark: #333;
+            --text-light: #666;
+            --border: #e0e0e0;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--light);
+            color: var(--text-dark);
+            line-height: 1.6;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        body.dark-mode {
+            background: var(--dark);
+            color: #e0e0e0;
+            --text-dark: #e0e0e0;
+            --text-light: #b0b0b0;
+            --gray: #2a2a2a;
+            --border: #444;
+        }
+
+        /* NAVBAR */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.2rem 5%;
+            background: var(--light);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            transition: background 0.3s;
+        }
+
+        body.dark-mode nav {
+            background: #1f1f1f;
+            border-bottom-color: #444;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo i {
+            font-size: 2rem;
+        }
+
+        .nav-center {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-center a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: color 0.3s;
+            position: relative;
+        }
+
+        .nav-center a:hover {
+            color: var(--primary);
+        }
+
+        .nav-center a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: width 0.3s;
+        }
+
+        .nav-center a:hover::after {
+            width: 100%;
+        }
+
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .theme-toggle {
+            background: none;
+            border: none;
+            font-size: 1.3rem;
+            cursor: pointer;
+            color: var(--text-dark);
+            transition: transform 0.3s;
+        }
+
+        .theme-toggle:hover {
+            transform: rotate(20deg);
+        }
+
+        @media (max-width: 768px) {
+            .nav-center {
+                gap: 1rem;
+                font-size: 0.9rem;
+            }
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                padding: 1rem 3%;
+            }
+            .nav-center {
+                display: none;
+            }
+            .logo {
+                font-size: 1.3rem;
+            }
+            .logo i {
+                font-size: 1.5rem;
+            }
+        }
+
+        /* HERO SECTION */
+        .hero {
+            padding: 6rem 5% 4rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .hero-content h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .hero-content p {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            margin-bottom: 2rem;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 0.9rem 1.8rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #0056b3;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 16px rgba(0, 123, 255, 0.3);
+        }
+
+        .btn-secondary {
+            background: var(--gray);
+            color: var(--text-dark);
+            border: 2px solid var(--primary);
+        }
+
+        .btn-secondary:hover {
+            background: var(--primary);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .hero-image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 8rem;
+            opacity: 0.1;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                grid-template-columns: 1fr;
+                padding: 3rem 5% 2rem;
+            }
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+            .hero-content p {
+                font-size: 1rem;
+            }
+            .hero-image {
+                display: none;
+            }
+        }
+
+        /* FEATURES SECTION */
+        .features {
+            background: var(--gray);
+            padding: 4rem 5%;
+            margin: 3rem 0;
+        }
+
+        body.dark-mode .features {
+            background: #242424;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 3rem;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .feature-card {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+            transition: all 0.3s;
+            border: 1px solid var(--border);
+        }
+
+        body.dark-mode .feature-card {
+            background: #1f1f1f;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 24px rgba(0, 123, 255, 0.15);
+            border-color: var(--primary);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .feature-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .feature-card p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        /* PRODUCTS SECTION */
+        .products {
+            padding: 4rem 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .product-filters {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 0.6rem 1.2rem;
+            border: 2px solid var(--border);
+            background: var(--light);
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: all 0.3s;
+            color: var(--text-dark);
+        }
+
+        body.dark-mode .filter-btn {
+            background: #1f1f1f;
+            border-color: #444;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            border-color: var(--primary);
+            background: var(--primary);
+            color: white;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .product-card {
+            background: var(--light);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: all 0.3s;
+        }
+
+        body.dark-mode .product-card {
+            background: #1f1f1f;
+            border-color: #444;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 28px rgba(0, 123, 255, 0.2);
+            border-color: var(--primary);
+        }
+
+        .product-header {
+            background: linear-gradient(135deg, var(--primary), #0056b3);
+            padding: 2rem;
+            text-align: center;
+            color: white;
+        }
+
+        .product-icon {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .product-name {
+            font-size: 1.3rem;
+            font-weight: 700;
+        }
+
+        .product-body {
+            padding: 1.5rem;
+        }
+
+        .product-desc {
+            color: var(--text-light);
+            font-size: 0.9rem;
+            margin-bottom: 1.2rem;
+            line-height: 1.5;
+        }
+
+        .price-range {
+            background: var(--gray);
+            padding: 0.8rem;
+            border-radius: 6px;
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        body.dark-mode .price-range {
+            background: #2a2a2a;
+        }
+
+        .packages {
+            margin-bottom: 1.2rem;
+            max-height: 150px;
+            overflow-y: auto;
+        }
+
+        .package-item {
+            padding: 0.6rem 0;
+            font-size: 0.9rem;
+            color: var(--text-light);
+            display: flex;
+            justify-content: space-between;
+            padding-bottom: 0.6rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .package-item:last-child {
+            border-bottom: none;
+        }
+
+        .package-name {
+            flex: 1;
+        }
+
+        .package-price {
+            font-weight: 600;
+            color: var(--text-dark);
+            white-space: nowrap;
+            margin-left: 1rem;
+        }
+
+        .product-note {
+            background: var(--gray);
+            padding: 0.8rem;
+            border-radius: 6px;
+            font-size: 0.8rem;
+            color: var(--text-light);
+            margin-bottom: 1rem;
+            border-left: 3px solid var(--primary);
+        }
+
+        body.dark-mode .product-note {
+            background: #2a2a2a;
+        }
+
+        .btn-order {
+            width: 100%;
+            background: var(--primary);
+            color: white;
+            padding: 0.8rem;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .btn-order:hover {
+            background: #0056b3;
+            transform: scale(1.02);
+        }
+
+        /* FORM SECTION */
+        .form-section {
+            background: var(--gray);
+            padding: 4rem 5%;
+            margin: 3rem 0;
+        }
+
+        body.dark-mode .form-section {
+            background: #242424;
+        }
+
+        .form-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+        }
+
+        body.dark-mode .form-container {
+            background: #1f1f1f;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            font-family: 'Poppins', sans-serif;
+            background: var(--light);
+            color: var(--text-dark);
+            transition: border 0.3s;
+        }
+
+        body.dark-mode .form-group input,
+        body.dark-mode .form-group select,
+        body.dark-mode .form-group textarea {
+            background: #2a2a2a;
+            border-color: #444;
+            color: #e0e0e0;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 8px rgba(0, 123, 255, 0.2);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .payment-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+            gap: 0.8rem;
+            margin-top: 0.5rem;
+        }
+
+        .payment-option {
+            position: relative;
+        }
+
+        .payment-option input[type="radio"] {
+            display: none;
+        }
+
+        .payment-label {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 0.8rem;
+            border: 2px solid var(--border);
+            border-radius: 6px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s;
+            background: var(--light);
+            color: var(--text-dark);
+            font-size: 0.75rem;
+            font-weight: 500;
+            min-height: 80px;
+        }
+
+        body.dark-mode .payment-label {
+            background: #2a2a2a;
+            border-color: #444;
+        }
+
+        .payment-label i {
+            font-size: 1.5rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .payment-option input[type="radio"]:checked + .payment-label {
+            border-color: var(--primary);
+            background: var(--primary);
+            color: white;
+        }
+
+        .btn-submit {
+            width: 100%;
+            padding: 1rem;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .btn-submit:hover {
+            background: #0056b3;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 16px rgba(0, 123, 255, 0.3);
+        }
+
+        /* FAQ SECTION */
+        .faq {
+            padding: 4rem 5%;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .accordion {
+            margin-top: 2rem;
+        }
+
+        .accordion-item {
+            background: var(--light);
+            border: 1px solid var(--border);
+            margin-bottom: 0.8rem;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: all 0.3s;
+        }
+
+        body.dark-mode .accordion-item {
+            background: #1f1f1f;
+            border-color: #444;
+        }
+
+        .accordion-header {
+            padding: 1.2rem;
+            cursor: pointer;
+            background: var(--gray);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        body.dark-mode .accordion-header {
+            background: #2a2a2a;
+        }
+
+        .accordion-header:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        .accordion-header.active {
+            background: var(--primary);
+            color: white;
+        }
+
+        .accordion-icon {
+            font-size: 1.2rem;
+            transition: transform 0.3s;
+        }
+
+        .accordion-header.active .accordion-icon {
+            transform: rotate(180deg);
+        }
+
+        .accordion-content {
+            padding: 1.2rem;
+            display: none;
+            background: var(--light);
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+
+        body.dark-mode .accordion-content {
+            background: #1f1f1f;
+        }
+
+        .accordion-content.active {
+            display: block;
+        }
+
+        /* CONTACT SECTION */
+        .contact {
+            padding: 4rem 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-top: 2rem;
+        }
+
+        .contact-info {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+        }
+
+        body.dark-mode .contact-info {
+            background: #1f1f1f;
+            border-color: #444;
+        }
+
+        .contact-item {
+            margin-bottom: 1.8rem;
+            display: flex;
+            gap: 1rem;
+        }
+
+        .contact-icon {
+            font-size: 1.5rem;
+            color: var(--primary);
+            min-width: 30px;
+            text-align: center;
+        }
+
+        .contact-detail h4 {
+            font-size: 1rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .contact-detail p {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        .contact-detail a {
+            color: var(--primary);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .contact-detail a:hover {
+            text-decoration: underline;
+        }
+
+        .operating-hours {
+            background: var(--gray);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+        }
+
+        body.dark-mode .operating-hours {
+            background: #2a2a2a;
+        }
+
+        .operating-hours h4 {
+            margin-bottom: 0.8rem;
+            color: var(--primary);
+        }
+
+        .hours-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.5rem 0;
+            font-size: 0.9rem;
+        }
+
+        .contact-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        @media (max-width: 768px) {
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* FOOTER */
+        footer {
+            background: var(--dark);
+            color: #bbb;
+            padding: 2rem 5%;
+            margin-top: 3rem;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            text-align: left;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            color: white;
+            margin-bottom: 1rem;
+        }
+
+        .footer-section a {
+            display: block;
+            color: #bbb;
+            text-decoration: none;
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: var(--primary);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #444;
+            padding-top: 1rem;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        /* TOAST */
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: var(--primary);
+            color: white;
+            padding: 1rem 1.5rem;
+            border-radius: 6px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            animation: slideIn 0.3s ease;
+            z-index: 1000;
+        }
+
+        @keyframes slideIn {
+            from {
+                transform: translateX(400px);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .toast {
+                right: 1rem;
+                bottom: 1rem;
+            }
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .payment-options {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">
+            <i class="fas fa-play-circle"></i>
+            <span>EmiStore</span>
+        </div>
+        <div class="nav-center">
+            <a href="#home">Home</a>
+            <a href="#produk">Produk</a>
+            <a href="#order">Cara Order</a>
+            <a href="#faq">FAQ</a>
+            <a href="#kontak">Kontak</a>
+        </div>
+        <div class="nav-right">
+            <button class="theme-toggle" id="themeToggle" title="Toggle Dark Mode">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Langganan Premium Tanpa Mahal</h1>
+            <p>Nikmati berbagai layanan streaming, editing, dan desain premium dengan harga terjangkau. Akses Netflix, Canva, CapCut, dan lebih banyak lagi!</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="document.getElementById('produk').scrollIntoView({behavior: 'smooth'})">Lihat Produk</button>
+                <button class="btn btn-secondary" onclick="document.getElementById('order').scrollIntoView({behavior: 'smooth'})">Order Sekarang</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <i class="fas fa-play"></i>
+        </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="features">
+        <h2 class="section-title">Mengapa Memilih Kami?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-tag"></i></div>
+                <h3>Harga Murah</h3>
+                <p>Harga terjangkau dengan kualitas premium yang terjamin</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                <h3>Terpercaya</h3>
+                <p>Transaksi aman dan terpercaya dengan garansi untuk produk tertentu</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-headset"></i></div>
+                <h3>Fast Respon</h3>
+                <p>Admin siap melayani Anda dengan respon cepat 24/7</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-boxes"></i></div>
+                <h3>Banyak Pilihan</h3>
+                <p>Berbagai pilihan langganan dari streaming hingga kreator</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section class="products" id="produk">
+        <h2 class="section-title">Produk Kami</h2>
+        <div class="product-filters">
+            <button class="filter-btn active" data-filter="semua">Semua</button>
+            <button class="filter-btn" data-filter="streaming">Streaming</button>
+            <button class="filter-btn" data-filter="editing">Editing</button>
+            <button class="filter-btn" data-filter="desain">Desain</button>
+            <button class="filter-btn" data-filter="game">Game</button>
+        </div>
+        <div class="products-grid" id="productsGrid"></div>
+    </section>
+
+    <!-- ORDER FORM SECTION -->
+    <section class="form-section" id="order">
+        <div class="form-container">
+            <h2 class="section-title" style="margin-bottom: 2rem;">Form Pemesanan</h2>
+            <form id="orderForm">
+                <input type="hidden" id="trxId">
+
+                <div class="form-group">
+                    <label for="name">Nama Lengkap *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="product">Pilih Produk *</label>
+                    <select id="product" name="product" required>
+                        <option value="">-- Pilih Produk --</option>
+                        <option value="Netflix Premium">Netflix Premium</option>
+                        <option value="Canva Premium">Canva Premium</option>
+                        <option value="CapCut Premium">CapCut Premium</option>
+                        <option value="WeTV Premium">WeTV Premium</option>
+                        <option value="Bstation Premium">Bstation Premium</option>
+                        <option value="Vidio Premiere">Vidio Premiere</option>
+                        <option value="Alight Motion Premium">Alight Motion Premium</option>
+                        <option value="YouTube Premium">YouTube Premium</option>
+                        <option value="Gift MLBB">Gift MLBB</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="package">Pilih Paket *</label>
+                    <select id="package" name="package" required>
+                        <option value="">-- Pilih Paket --</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Metode Pembayaran *</label>
+                    <div class="payment-options">
+                        <div class="payment-option">
+                            <input type="radio" id="dana" name="payment" value="Dana" required>
+                            <label for="dana" class="payment-label">
+                                <i class="fas fa-money-bill-wave"></i><br>Dana
+                            </label>
+                        </div>
+                        <div class="payment-option">
+                            <input type="radio" id="gopay" name="payment" value="GoPay">
+                            <label for="gopay" class="payment-label">
+                                <i class="fas fa-wallet"></i><br>GoPay
+                            </label>
+                        </div>
+                        <div class="payment-option">
+                            <input type="radio" id="ovo" name="payment" value="OVO">
+                            <label for="ovo" class="payment-label">
+                                <i class="fas fa-coins"></i><br>OVO
+                            </label>
+                        </div>
+                        <div class="payment-option">
+                            <input type="radio" id="seabank" name="payment" value="Seabank">
+                            <label for="seabank" class="payment-label">
+                                <i class="fas fa-piggy-bank"></i><br>Seabank
+                            </label>
+                        </div>
+                        <div class="payment-option">
+                            <input type="radio" id="qris" name="payment" value="QRIS">
+                            <label for="qris" class="payment-label">
+                                <i class="fas fa-qrcode"></i><br>QRIS
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="notes">Catatan Tambahan</label>
+                    <textarea id="notes" name="notes" placeholder="Tuliskan catatan atau pertanyaan khusus..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">Kirim Pesanan</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="faq" id="faq">
+        <h2 class="section-title">Pertanyaan Umum (FAQ)</h2>
+        <div class="accordion">
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Bagaimana cara pemesanan?</span>
+                    <span class="accordion-icon"><i class="fas fa-chevron-down"></i></span>
+                </div>
+                <div class="accordion-content">
+                    Anda dapat memesan melalui form pemesanan di halaman ini atau langsung hubungi kami via WhatsApp. Isi data diri, pilih produk dan paket yang diinginkan, kemudian kirim. Admin akan memproses pesanan Anda dalam waktu singkat.
+                </div>
+            </div>
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Apakah akun bisa di-share?</span>
+                    <span class="accordion-icon"><i class="fas fa-chevron-down"></i></span>
+                </div>
+                <div class="accordion-content">
+                    Tergantung produk yang dipilih. Sebagian produk tersedia pilihan sharing (akun bersama) dan private (akun pribadi). Setiap produk memiliki ketentuan berbeda, silakan cek detail di halaman produk atau tanya ke admin.
+                </div>
+            </div>
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Berapa lama durasi akun?</span>
+                    <span class="accordion-icon"><i class="fas fa-chevron-down"></i></span>
+                </div>
+                <div class="accordion-content">
+                    Durasi akun sesuai dengan paket yang Anda pilih, mulai dari harian, mingguan, hingga tahunan. Informasi lengkap durasi tersedia di deskripsi setiap produk.
+                </div>
+            </div>
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Apakah ada garansi?</span>
+                    <span class="accordion-icon"><i class="fas fa-chevron-down"></i></span>
+                </div>
+                <div class="accordion-content">
+                    Kami menyediakan garansi untuk produk tertentu seperti Alight Motion Private dengan opsi garansi. Garansi berlaku untuk human error seperti akun ter-cancel tidak sengaja. Detail garansi tersedia di halaman produk.
+                </div>
+            </div>
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Bagaimana jika akun tidak bisa digunakan?</span>
+                    <span class="accordion-icon"><i class="fas fa-chevron-down"></i></span>
+                </div>
+                <div class="accordion-content">
+                    Hubungi admin kami segera via WhatsApp atau email. Kami siap membantu troubleshooting dan memberikan solusi. Jangan lupa lampirkan ID transaksi Anda untuk mempercepat proses.
+                </div>
+            </div>
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Metode pembayaran apa saja yang diterima?</span>
+                    <span class="accordion-icon"><i class="fas fa-chevron-down"></i></span>
+                </div>
+                <div class="accordion-content">
+                    Kami menerima pembayaran melalui Dana, GoPay, OVO, Seabank, dan QRIS. Setelah Anda memilih metode pembayaran, admin akan mengirimkan nomor rekening atau link pembayaran.
+                </div>
+            </div>
+            <div class="accordion-item">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <span>Berapa lama akun dikirim setelah pembayaran?</span>
+                    <span class="accordion-icon"><i class="fas fa-chevron-down"></i></span>
+                </div>
+                <div class="accordion-content">
+                    Admin kami siap melayani 24/7 dengan respon cepat. Akun biasanya dikirimkan dalam beberapa menit hingga maksimal 1 jam setelah pembayaran dikonfirmasi, tergantung kesibukan admin.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="kontak">
+        <h2 class="section-title">Hubungi Kami</h2>
+        <div class="contact-content">
+            <div class="contact-info">
+                <div class="operating-hours">
+                    <h4><i class="fas fa-clock"></i> Jam Operasional</h4>
+                    <div class="hours-item">
+                        <span>Senin - Jumat</span>
+                        <span>08:00 - 22:00</span>
+                    </div>
+                    <div class="hours-item">
+                        <span>Sabtu - Minggu</span>
+                        <span>10:00 - 22:00</span>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+                    <div class="contact-detail">
+                        <h4>WhatsApp</h4>
+                        <p><a href="https://wa.me/62895391694499" target="_blank">+62 +62 895-3916-94499</a></p>
+                        <small>Tersedia untuk pemesanan & support</small>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                    <div class="contact-detail">
+                        <h4>Email</h4>
+                        <p><a href="mailto:emipay@yahoo.com">emipay@yahoo.com</a></p>
+                        <small>Untuk pertanyaan umum & komplain</small>
+                    </div>
+                </div>
+
+                <div class="contact-buttons">
+                    <a href="https://wa.me/62895391694499" target="_blank" class="btn btn-primary" style="flex: 1; text-align: center; text-decoration: none;">
+                        <i class="fab fa-whatsapp"></i> Hubungi WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-info">
+                <h3 style="margin-bottom: 1.5rem;">Info Penting</h3>
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-question-circle"></i></div>
+                    <div class="contact-detail">
+                        <h4>Bagaimana cara order?</h4>
+                        <p>Isi form pemesanan atau hubungi WhatsApp admin untuk bantuan lebih lanjut.</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-shield-alt"></i></div>
+                    <div class="contact-detail">
+                        <h4>Keamanan Transaksi</h4>
+                        <p>Data Anda aman dan tidak akan dibagikan ke pihak ketiga tanpa izin.</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-sync"></i></div>
+                    <div class="contact-detail">
+                        <h4>Perpanjangan Akun</h4>
+                        <p>Akun dapat diperpanjang dengan menghubungi admin dan melakukan pembayaran ulang.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4><i class="fas fa-play-circle"></i> EmiStore</h4>
+                <p style="font-size: 0.9rem; margin-bottom: 1rem;">Langganan Premium Tanpa Mahal - Nikmati berbagai layanan premium dengan harga spesial.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Menu</h4>
+                <a href="#home">Home</a>
+                <a href="#produk">Produk</a>
+                <a href="#order">Cara Order</a>
+                <a href="#faq">FAQ</a>
+                <a href="#kontak">Kontak</a>
+            </div>
+            <div class="footer-section">
+                <h4>Kategori</h4>
+                <a href="#produk">Streaming</a>
+                <a href="#produk">Editing</a>
+                <a href="#produk">Desain</a>
+                <a href="#produk">Game</a>
+            </div>
+            <div class="footer-section">
+                <h4>Kontak</h4>
+                <a href="https://wa.me/62895391694499" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                <a href="mailto:emipay@yahoo.com"><i class="fas fa-envelope"></i> Email</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 EmiStore. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const productsData = [
+            {
+                id: 'netflix',
+                name: 'Netflix Premium',
+                category: 'streaming',
+                icon: 'fas fa-play-circle',
+                description: 'Nikmati Netflix Premium dengan kualitas terbaik tanpa iklan.',
+                priceRange: 'Rp 4.000 - Rp 30.000',
+                packages: [
+                    { name: '1 Profil 2 User 1 Hari', price: 'Rp 4.000' },
+                    { name: '1 Profil 2 User 2 Hari', price: 'Rp 7.000' },
+                    { name: '1 Profil 2 User 3 Hari', price: 'Rp 8.000' },
+                    { name: '1 Profil 2 User 5 Hari', price: 'Rp 10.000' },
+                    { name: '1 Profil 2 User 7 Hari', price: 'Rp 14.000' },
+                    { name: '1 Profil 2 User 1 Bulan', price: 'Rp 26.000' },
+                    { name: '1 Profile 1 User 1 Bulan', price: 'Rp 30.000' }
+                ],
+                note: 'Login 1 device. Untuk laptop/iOS/TV disarankan 1 user.'
+            },
+            {
+                id: 'canva',
+                name: 'Canva Premium',
+                category: 'desain',
+                icon: 'fas fa-palette',
+                description: 'Akses semua fitur premium Canva untuk desain memukau.',
+                priceRange: 'Rp 4.500 - Rp 10.000',
+                packages: [
+                    { name: '3 Hari', price: 'Rp 4.500' },
+                    { name: '1 Minggu', price: 'Rp 6.500' },
+                    { name: '1 Bulan', price: 'Rp 10.000' }
+                ],
+                note: 'Premium + Designer +Rp 1.500. Kirim gmail ke admin.'
+            },
+            {
+                id: 'capcut',
+                name: 'CapCut Premium',
+                category: 'editing',
+                icon: 'fas fa-video',
+                description: 'Unlock semua fitur CapCut untuk editing video profesional.',
+                priceRange: 'Rp 25.000 - Rp 40.000',
+                packages: [
+                    { name: 'Sharing Handphone 1 Bulan', price: 'Rp 25.000' },
+                    { name: 'Sharing Laptop/PC 1 Bulan', price: 'Rp 40.000' }
+                ],
+                note: 'HP max 1 device, Laptop/PC max 3 device.'
+            },
+            {
+                id: 'wetv',
+                name: 'WeTV Premium',
+                category: 'streaming',
+                icon: 'fas fa-film',
+                description: 'Nikmati drama Asia terbaru tanpa iklan.',
+                priceRange: 'Rp 17.000',
+                packages: [
+                    { name: '1 Bulan', price: 'Rp 17.000' }
+                ],
+                note: 'Akun sharing dari admin. Langsung bisa digunakan.'
+            },
+            {
+                id: 'bstation',
+                name: 'Bstation Premium',
+                category: 'streaming',
+                icon: 'fas fa-tv',
+                description: 'Nikmati konten eksklusif Bstation dengan kualitas premium.',
+                priceRange: 'Rp 13.000 - Rp 205.000',
+                packages: [
+                    { name: '7 Hari', price: 'Rp 13.000' },
+                    { name: '14 Hari', price: 'Rp 17.000' },
+                    { name: '31 Hari', price: 'Rp 30.000' },
+                    { name: '93 Hari', price: 'Rp 80.000' },
+                    { name: '366 Hari', price: 'Rp 205.000' }
+                ],
+                note: 'Akun private dengan kode redeem.'
+            },
+            {
+                id: 'vidio',
+                name: 'Vidio Premiere',
+                category: 'streaming',
+                icon: 'fas fa-stream',
+                description: 'Akses Vidio tanpa iklan dengan kualitas HD.',
+                priceRange: 'Rp 25.000',
+                packages: [
+                    { name: 'Platinum 1 Bulan 2 User', price: 'Rp 25.000' }
+                ],
+                note: 'Akun dari admin. Tinggal pakai dan nikmati.'
+            },
+            {
+                id: 'alightmotion',
+                name: 'Alight Motion Premium',
+                category: 'editing',
+                icon: 'fas fa-magic',
+                description: 'Aplikasi editing video profesional dengan fitur premium.',
+                priceRange: 'Rp 6.000 - Rp 60.000',
+                packages: [
+                    { name: 'Sharing 1 Bulan', price: 'Rp 6.000' },
+                    { name: 'Sharing 6 Bulan', price: 'Rp 9.000' },
+                    { name: 'Sharing 1 Tahun', price: 'Rp 12.000' },
+                    { name: 'Private 1 Tahun Tanpa Garansi', price: 'Rp 30.000' },
+                    { name: 'Private 1 Tahun Dengan Garansi', price: 'Rp 60.000' }
+                ],
+                note: 'Garansi berlaku untuk human error.'
+            },
+            {
+                id: 'youtube',
+                name: 'YouTube Premium',
+                category: 'streaming',
+                icon: 'fab fa-youtube',
+                description: 'Nikmati YouTube tanpa iklan & background play.',
+                priceRange: 'Rp 6.000 - Rp 11.000',
+                packages: [
+                    { name: 'Via Invite 1 Bulan', price: 'Rp 6.000' },
+                    { name: 'Via Invite + Email Baru', price: 'Rp 11.000' }
+                ],
+                note: 'Gunakan akun fresh yang belum pernah premium.'
+            },
+            {
+                id: 'mlbb',
+                name: 'Gift MLBB',
+                category: 'game',
+                icon: 'fas fa-gem',
+                description: 'Starlight Card, Weekly Diamond dan item MLBB.',
+                priceRange: 'Rp 24.000 - Rp 47.000',
+                packages: [
+                    { name: 'Starlight Card [300💎]', price: 'Rp 47.000' },
+                    { name: 'Create Squad [199💎]', price: 'Rp 27.000' },
+                    { name: 'Change Name [239💎]', price: 'Rp 45.000' },
+                    { name: 'Weekly Diamond Brazil', price: 'Rp 24.000' },
+                    { name: 'Weekly Diamond Global', price: 'Rp 27.000' },
+                    { name: 'Weekly Diamond Turkey', price: 'Rp 29.000' },
+                    { name: 'Weekly Diamond Filipina', price: 'Rp 33.000' }
+                ],
+                note: 'Format: ID Server + Username ML'
+            }
+        ];
+
+        function renderProducts(filter = 'semua') {
+            const grid = document.getElementById('productsGrid');
+            grid.innerHTML = '';
+            const filtered = filter === 'semua' ? productsData : productsData.filter(p => p.category === filter);
+
+            filtered.forEach(product => {
+                const card = document.createElement('div');
+                card.className = 'product-card';
+                card.innerHTML = `
+                    <div class="product-header">
+                        <div class="product-icon"><i class="${product.icon}"></i></div>
+                        <div class="product-name">${product.name}</div>
+                    </div>
+                    <div class="product-body">
+                        <p class="product-desc">${product.description}</p>
+                        <div class="price-range">${product.priceRange}</div>
+                        <div class="packages">
+                            ${product.packages.map(pkg => `
+                                <div class="package-item">
+                                    <span class="package-name">${pkg.name}</span>
+                                    <span class="package-price">${pkg.price}</span>
+                                </div>
+                            `).join('')}
+                        </div>
+                        <div class="product-note">
+                            <i class="fas fa-info-circle"></i> ${product.note}
+                        </div>
+                        <button class="btn-order" onclick="selectProduct('${product.name}')">Pesan Sekarang</button>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                renderProducts(this.dataset.filter);
+            });
+        });
+
+        function selectProduct(productName) {
+            document.getElementById('product').value = productName;
+            document.getElementById('package').innerHTML = '<option value="">-- Pilih Paket --</option>';
+            
+            const product = productsData.find(p => p.name === productName);
+            if (product) {
+                product.packages.forEach(pkg => {
+                    const option = document.createElement('option');
+                    option.value = pkg.name;
+                    option.textContent = `${pkg.name} - ${pkg.price}`;
+                    document.getElementById('package').appendChild(option);
+                });
+            }
+            
+            document.getElementById('order').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        document.getElementById('product').addEventListener('change', function() {
+            const product = productsData.find(p => p.name === this.value);
+            document.getElementById('package').innerHTML = '<option value="">-- Pilih Paket --</option>';
+            
+            if (product) {
+                product.packages.forEach(pkg => {
+                    const option = document.createElement('option');
+                    option.value = pkg.name;
+                    option.textContent = `${pkg.name} - ${pkg.price}`;
+                    document.getElementById('package').appendChild(option);
+                });
+            }
+        });
+
+        function generateTrxId(name) {
+            const initials = name.split(' ').map(n => n[0]).join('').toUpperCase().slice(0, 2);
+            const timestamp = Date.now().toString().slice(-6);
+            const random = Math.floor(Math.random() * 10000).toString().padStart(4, '0');
+            return `${initials}-${timestamp}-${random}`;
+        }
+
+        document.getElementById('themeToggle').addEventListener('click', function() {
+            document.body.classList.toggle('dark-mode');
+            const icon = this.querySelector('i');
+            if (document.body.classList.contains('dark-mode')) {
+                icon.classList.remove('fa-moon');
+                icon.classList.add('fa-sun');
+                localStorage.setItem('theme', 'dark');
+            } else {
+                icon.classList.remove('fa-sun');
+                icon.classList.add('fa-moon');
+                localStorage.removeItem('theme');
+            }
+        });
+
+        if (localStorage.getItem('theme') === 'dark') {
+            document.body.classList.add('dark-mode');
+            document.getElementById('themeToggle').querySelector('i').classList.remove('fa-moon');
+            document.getElementById('themeToggle').querySelector('i').classList.add('fa-sun');
+        }
+
+        function toggleAccordion(header) {
+            const content = header.nextElementSibling;
+            const isActive = header.classList.contains('active');
+
+            document.querySelectorAll('.accordion-header').forEach(h => {
+                h.classList.remove('active');
+            });
+            document.querySelectorAll('.accordion-content').forEach(c => {
+                c.classList.remove('active');
+            });
+
+            if (!isActive) {
+                header.classList.add('active');
+                content.classList.add('active');
+            }
+        }
+
+        document.getElementById('orderForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const product = document.getElementById('product').value;
+            const package_ = document.getElementById('package').value;
+            const payment = document.querySelector('input[name="payment"]:checked')?.value;
+            const notes = document.getElementById('notes').value.trim();
+
+            if (!name || !email || !product || !package_ || !payment) {
+                showToast('Harap isi semua field yang diperlukan!', 'error');
+                return;
+            }
+
+            const trxId = generateTrxId(name);
+            document.getElementById('trxId').value = trxId;
+
+            const message = `📦 PESANAN BARU DARI EMI STORE\n\n` +
+                `🆔 ID TRX: ${trxId}\n` +
+                `👤 Nama: ${name}\n` +
+                `📧 Email: ${email}\n` +
+                `📦 Produk: ${product}\n` +
+                `📌 Paket: ${package_}\n` +
+                `💳 Metode: ${payment}\n` +
+                `📝 Catatan: ${notes || '-'}\n\n` +
+                `⏰ Waktu: ${new Date().toLocaleString('id-ID')}\n\n` +
+                `Mohon segera proses pesanan ini. Terima kasih!`;
+
+            const waNumber = '62895391694499';
+            const waMessage = encodeURIComponent(message);
+            window.open(`https://wa.me/${waNumber}?text=${waMessage}`, '_blank');
+
+            showToast('✅ Pesanan terkirim ke WhatsApp! Admin akan segera menghubungi Anda.', 'success');
+
+            this.reset();
+            document.getElementById('product').innerHTML = '<option value="">-- Pilih Produk --</option>';
+            document.getElementById('package').innerHTML = '<option value="">-- Pilih Paket --</option>';
+        });
+
+        function showToast(message, type = 'info') {
+            const toast = document.createElement('div');
+            toast.className = 'toast';
+            toast.textContent = message;
+            if (type === 'error') {
+                toast.style.background = '#dc3545';
+            } else if (type === 'success') {
+                toast.style.background = '#28a745';
+            }
+            document.body.appendChild(toast);
+
+            setTimeout(() => {
+                toast.remove();
+            }, 3000);
+        }
+
+        renderProducts();
+    </script>
+</body>
+</html>
